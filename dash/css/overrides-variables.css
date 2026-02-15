@@ -1,0 +1,96 @@
+/* ===================================
+   OVERRIDES - VARIABLES
+   Bootstrap & Atlantis variable overrides
+   =================================== */
+
+:root {
+  /* Bootstrap Primary Colors */
+  --bs-primary: #1a73e8;
+  --bs-primary-rgb: 26, 115, 232;
+  --bs-primary-hover: #1557b0;
+  --bs-primary-active: #104a94;
+  
+  /* Bootstrap Secondary Colors */
+  --bs-secondary: #5f6368;
+  --bs-secondary-rgb: 95, 99, 104;
+  --bs-success: #34a853;
+  --bs-success-rgb: 52, 168, 83;
+  --bs-danger: #ea4335;
+  --bs-danger-rgb: 234, 67, 53;
+  --bs-warning: #fbbc04;
+  --bs-warning-rgb: 251, 188, 4;
+  --bs-info: #4285f4;
+  --bs-info-rgb: 66, 133, 244;
+  
+  /* Neutral Colors */
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  
+  /* Border Radius */
+  --bs-border-radius: 8px;
+  --bs-border-radius-sm: 6px;
+  --bs-border-radius-lg: 12px;
+  --bs-border-radius-xl: 16px;
+  --bs-border-radius-xxl: 20px;
+  
+  /* Shadows */
+  --bs-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --bs-box-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --bs-box-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  
+  /* Typography */
+  --bs-font-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-font-monospace: "JetBrains Mono", "Fira Code", Consolas, Monaco, monospace;
+  --bs-font-size-base: 0.875rem;
+  --bs-font-weight-normal: 400;
+  --bs-font-weight-medium: 500;
+  --bs-font-weight-semibold: 600;
+  --bs-font-weight-bold: 700;
+  
+  /* Spacing */
+  --bs-spacer: 1rem;
+  --bs-spacer-2: 0.5rem;
+  --bs-spacer-3: 1rem;
+  --bs-spacer-4: 1.5rem;
+  --bs-spacer-5: 3rem;
+  
+  /* Atlantis Theme Specific Overrides */
+  --atlantis-primary: var(--bs-primary);
+  --atlantis-sidebar-bg: #2c3e50;
+  --atlantis-header-bg: #ffffff;
+  --atlantis-card-bg: #ffffff;
+  --atlantis-body-bg: #f5f6fa;
+  
+  /* Custom Application Variables */
+  --app-header-height: 70px;
+  --app-sidebar-width: 250px;
+  --app-sidebar-collapsed-width: 70px;
+  --app-transition-speed: 0.3s;
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+  --bs-body-bg: #1a1a1a;
+  --bs-body-color: #ffffff;
+  --atlantis-card-bg: #2d3748;
+  --atlantis-header-bg: #2d3748;
+  --atlantis-sidebar-bg: #1a202c;
+  --bs-gray-100: #2d3748;
+  --bs-gray-200: #4a5568;
+  --bs-gray-300: #718096;
+  --bs-gray-400: #a0aec0;
+  --bs-gray-500: #cbd5e0;
+  --bs-gray-600: #e2e8f0;
+  --bs-gray-700: #edf2f7;
+  --bs-gray-800: #f7fafc;
+  --bs-gray-900: #ffffff;
+}
